@@ -1,0 +1,13 @@
+{
+  "build" : 7,
+  "date" : "January 1, 2027",
+  "file" : "PianYes-1.7.pianyes",
+  "sha256" : "454b56e5a58676af6a3bb61f3f7eeb0291f76e818ce0daec44f2fe584e8c54e3",
+  "signature" : "NqKuAyk1h2Sp+/1xHwsAqsj02yhTTMwLCwmLYXEok+n5ls6WDhBJvR4CM4Pa51ndAuJzErWTq8mWbB1OXv96Dw==",
+  "size" : 8695157,
+  "songChanges" : false,
+  "version" : "1.7",
+  "whatsNew" : [
+    "PianYes can walk you through every room, six classical songs have the right notes, and it tells you when an update is ready."
+  ]
+}
